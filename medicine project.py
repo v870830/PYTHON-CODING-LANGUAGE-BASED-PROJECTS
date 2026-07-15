@@ -1,0 +1,1 @@
+dieses=input("enter the dieses which you want to take mediciene")
